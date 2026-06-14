@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+pillow
+sqlalchemy[asyncio]>=2.0.0
+aiosqlite
+pydantic-settings
+bcrypt
+python-jose[cryptography]
+python-dotenv
+email-validator
+
